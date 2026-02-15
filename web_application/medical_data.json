@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "question": "What is hypertension?",
+    "answer": "Hypertension is a condition where blood pressure is consistently high.",
+    "disease": "Hypertension"
+  },
+  {
+    "id": "2",
+    "question": "What is diabetes?",
+    "answer": "Diabetes is a chronic disease affecting blood sugar regulation.",
+    "disease": "Diabetes"
+  },
+  {
+    "id": "3",
+    "question": "What is asthma?",
+    "answer": "Asthma is a respiratory condition causing breathing difficulty.",
+    "disease": "Asthma"
+  }
+]
